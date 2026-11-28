@@ -60,6 +60,8 @@
 		BC7DC43512AD400B9DA0E6D8 /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = Resources/tr.lproj/Localizable.strings; sourceTree = "<group>"; };
 		A3E1C0D24B7F4E9A8C6D2B10 /* he */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = he; path = Resources/he.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		5F9B2E7C1D4A4C3B9E8F6A21 /* he */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = he; path = Resources/he.lproj/Localizable.strings; sourceTree = "<group>"; };
+		7C4D2A9E1B3F4E6A8D5C0B11 /* vi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = vi; path = Resources/vi.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		9E6B3C1A5D7F4A2E8B0C6D12 /* vi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = vi; path = Resources/vi.lproj/Localizable.strings; sourceTree = "<group>"; };
 		02A713C4B5A1623480A005D6 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = Resources/ja.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		093D4362C938821DE02B9032 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = Resources/es.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		0BB7EC0F2A5A6A313F782DCA /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = Resources/fr.lproj/InfoPlist.strings; sourceTree = "<group>"; };
@@ -277,6 +279,7 @@
 				pt,
 				tr,
 				he,
+				vi,
 			);
 			mainGroup = 400000000000000000000001;
 			productRefGroup = 400000000000000000000007 /* Products */;
@@ -402,6 +405,7 @@
 				B6189259C1AE18847A742A13 /* pt */,
 				BC7DC43512AD400B9DA0E6D8 /* tr */,
 				5F9B2E7C1D4A4C3B9E8F6A21 /* he */,
+				9E6B3C1A5D7F4A2E8B0C6D12 /* vi */,
 			);
 			name = Localizable.strings;
 			sourceTree = "<group>";
@@ -422,6 +426,7 @@
 				7DDF05F5D35AB063DB447879 /* pt */,
 				7417A2F8D14F4DFCA2F9A3F2 /* tr */,
 				A3E1C0D24B7F4E9A8C6D2B10 /* he */,
+				7C4D2A9E1B3F4E6A8D5C0B11 /* vi */,
 			);
 			name = InfoPlist.strings;
 			sourceTree = "<group>";

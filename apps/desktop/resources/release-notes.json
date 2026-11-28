@@ -58,5 +58,10 @@
     "כל מכשיר מרוחק נפתח בחלון שליטה משלו. בהתחברות מחדש החלון חוזר לגודל האחרון שהיה לו באותו מכשיר.",
     "ב-macOS וב-Windows אפשר עכשיו לבחור בהגדרות מסך פרטיות שחור לגמרי.",
     "כפתור השליטה הצף מתעמעם ומתכווץ אחרי שלוש שניות בלי פעילות, כדי שלא יסתיר את המסך המרוחק."
+  ],
+  "vi": [
+    "Mỗi thiết bị từ xa được mở trong một cửa sổ điều khiển riêng. Khi kết nối lại, kích thước cửa sổ dùng lần trước cho thiết bị đó sẽ được khôi phục.",
+    "Trên macOS và Windows, giờ bạn có thể chọn màn hình riêng tư màu đen hoàn toàn trong Cài đặt.",
+    "Nút điều khiển từ xa nổi sẽ mờ dần và thu gọn sau ba giây không hoạt động."
   ]
 }
